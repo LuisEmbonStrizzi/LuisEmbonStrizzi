@@ -59,7 +59,7 @@ It reads a product listing on Mercado Libre, Latin America's largest online mark
 **Machine learning and computer vision**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-1b335f?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit-learn-1b335f?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1b335f?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-1b335f?style=for-the-badge&logo=numpy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-1b335f?style=for-the-badge&logo=pandas&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-1b335f?style=for-the-badge&logo=opencv&logoColor=white)
