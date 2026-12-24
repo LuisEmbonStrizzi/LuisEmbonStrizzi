@@ -11,7 +11,7 @@ I'm a fourth-year AI Engineering student at Universidad de San Andrés, in Bueno
 <p align="center">
   <a href="https://claude.ai/artifact/V9dHxzpLqeztyTBRwyVrna"><img src="images/hawkeye.webp" width="32%" alt="A clay court in 3D with a bounce marked: in by 99 cm"></a>
   <a href="https://cvae-roundabout-demo.vercel.app"><img src="images/roundabout.webp" width="32%" alt="Cars in a roundabout with the possible paths drawn for each one"></a>
-  <a href="https://prompty-ashen-alpha.vercel.app"><img src="images/prompty.webp" width="32%" alt="Hackathon stage with a screen that reads First Place Ecommerce, Prompty"></a>
+  <a href="https://luisembon.vercel.app/#prompty"><img src="images/prompty.webp" width="32%" alt="Hackathon stage with a screen that reads First Place Ecommerce, Prompty"></a>
 </p>
 
 ### 🎾 Hawkeye 2026: tennis line calls from a single camera
@@ -38,7 +38,7 @@ It reads a product listing on Mercado Libre, Latin America's largest online mark
 
 **Under the hood:** a process built with Claude that reviews, researches, writes and generates images. DSPy improves its instructions by testing them on real products instead of tuning them by hand.
 
-`Python` `Claude` `DSPy` `FastAPI` · [Try it](https://prompty-ashen-alpha.vercel.app)
+`Python` `Claude` `DSPy` `FastAPI`
 
 ## Other things I've made
 
