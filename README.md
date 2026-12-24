@@ -43,7 +43,7 @@ It reads a product listing on Mercado Libre, Latin America's largest online mark
 ## Other things I've made
 
 - **[Skin condition classifier](https://scin-derma-demo.vercel.app)**: suggests which of 13 skin conditions a photo looks like. It runs in the browser, so the photo never leaves the device. `PyTorch` `Next.js`
-- **[Paper Scout](https://paper-scout-gold.vercel.app)**: an agent that picks new AI papers every day and checks each fact against the source before publishing it. `Claude` `Next.js`
+- **[Paper Scout](https://paper-scout-gold.vercel.app)**: an agent that picked new AI papers every morning and checked each fact against the source before publishing it. `Claude` `Next.js`
 - **Dispute assistant**: a support agent for a made-up bank app. It finds the wrong charge, checks the rules and opens the case. You can watch it in [my portfolio](https://luisembon.vercel.app). `Claude` `FastAPI` `PostgreSQL` `MongoDB` `Docker`
 - **Machine learning from scratch**: four course projects where I wrote the models by hand: [house prices](https://github.com/LuisEmbonStrizzi/housing-regression-from-scratch), [students who may need help](https://github.com/LuisEmbonStrizzi/student-risk-classification), [Japanese handwriting](https://github.com/LuisEmbonStrizzi/kuzushiji-neural-nets) and [grouping clothes](https://github.com/LuisEmbonStrizzi/fashion-mnist-unsupervised).
 
